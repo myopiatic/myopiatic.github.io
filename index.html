@@ -1,14 +1,16 @@
 <!DOCTYPE html>
+<!-- Hi! -->
 <html lang="en">
     <head>
         <title>about me</title>
         <link rel="stylesheet" href="style.css">
         <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+        <script src="script.js" defer></script>
     </head>
     <body>
         <div id="wrapper">
             <div id="main">
-                <div class="window">
+                <div class="window" style="left: 30px; top: 50px;">
                     <div class="window-title">
                         <img src="assets/computer_16.png" width="16px" height="16px" alt="computer icon" />
                         <p>about me</p>
@@ -24,6 +26,19 @@
                     </div>
                     <div class="window-buttons">
                         <button type="button">OK</button>
+                    </div>
+                </div>
+                <div class="window" style="left: 430px; top: 100px;">
+                    <div class="window-title">
+                        <img src="assets/executable_16.png" width="16px" height="16px" alt="executable icon" />
+                        <p>counter</p>
+                    </div>
+                    <div class="window-body">
+                        <h2 id="counter">0</h2>
+                        <p>it saves! probably...</p>
+                    </div>
+                    <div class="window-buttons">
+                        <button type="button" id="increment">add</button>
                     </div>
                 </div>
             </div>

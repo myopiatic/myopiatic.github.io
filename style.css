@@ -20,6 +20,7 @@ body {
 
 #main {
     display: flex;
+    position: relative;
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -29,24 +30,31 @@ body {
 }
 
 .window {
+    position: absolute;
     border-top: 2px solid #fff;
     border-left: 2px solid #fff;
     border-bottom: 2px solid #000;
     border-right: 2px solid #000;
     background-color: #c1c4c8;
+    min-width: 100px;
     padding: 1px;
 }
 
 .window-title {
     display: flex;
     align-items: center;
-    color: #fff;
-    background-color: #1c00a6;
+    color: #a5a5a5;
+    background-color: #808080;
     height: 20px;
     padding: 2px 4px;
     margin-bottom: 4px;
     font-weight: bold;
     gap: 3px;
+}
+
+.window.active .window-title {
+    color: #fff;
+    background-color: #1c00a6;
 }
 
 .window-body {
@@ -64,11 +72,12 @@ body {
     justify-content: flex-end;
     padding-right: 7px;
     padding-bottom: 7px;
+    gap: 5px;
 }
 
 .window-buttons button {
     background-color: #c9c8c6;
-    min-width: 70px;
+    max-width: 70px;
     border-top: 1px solid #fff;
     border-left: 1px solid #fff;
     border-bottom: 1px solid #000;
