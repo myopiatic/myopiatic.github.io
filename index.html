@@ -2,7 +2,7 @@
 <!-- Hi! -->
 <html lang="en">
     <head>
-        <title>about me</title>
+        <title>about myopiatic</title>
         <link rel="stylesheet" href="style.css">
         <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
         <script src="script.js" defer></script>
@@ -10,27 +10,29 @@
     <body>
         <div id="wrapper">
             <div id="main">
-                <div class="window">
+                <div class="window" style="left: 460px; top: 330px;">
                     <div class="window-title">
-                        <img src="assets/computer_16.png" width="16px" height="16px" alt="computer icon" />
+                        <img src="assets/computer_16.png" width="16px" height="16px" />
                         <p>about me</p>
                     </div>
                     <div class="window-body">
                         <div id="avatar-row">
-                            <img src="assets/avatar.png" width="64px" height="64px" alt="my profile picture" id="avatar" />
+                            <img src="assets/avatar.png" width="64px" height="64px" id="avatar" />
                             <h2>hello!</h2>
                         </div>
                         <p>
-                            i'm myopiatic. i don't even know what i'm doing.
+                            i'm <i>myopiatic.</i> i don't even know what i'm doing.
+                            i just make stuff whenever i feel like doing so, though i'm terrible at it.
+                        </p>
+                        <p>
+                            i like rhythm games and anime, my favourite anime is <a href="https://myanimelist.net/anime/37517/Happy_Sugar_Life" target="_blank" rel="noopener noreferrer">hsl</a>,
+                            though i don't watch anime as much as i used to.
                         </p>
                     </div>
-                    <div class="window-buttons">
-                        <button type="button">OK</button>
-                    </div>
                 </div>
-                <div class="window" style="left: 300px; top: 434px;">
+                <div class="window" style="left: 300px; top: 454px;">
                     <div class="window-title">
-                        <img src="assets/executable_16.png" width="16px" height="16px" alt="executable icon" />
+                        <img src="assets/executable_16.png" width="16px" height="16px" />
                         <p>counter</p>
                     </div>
                     <div class="window-body">
@@ -39,6 +41,51 @@
                     </div>
                     <div class="window-buttons">
                         <button type="button" id="increment">add</button>
+                    </div>
+                </div>
+                <div class="window" style="left: 600px; top: 622px;">
+                    <div class="window-title">
+                        <img src="assets/paint_16.png" width="16px" height="16px" />
+                        <p>satou</p>
+                    </div>
+                    <div class="window-body">
+                        <img src="assets/hsl.jpg" width="300px" height="auto" />
+                    </div>
+                </div>
+                <div class="window" style="left: 809px; top: 305px;">
+                    <div class="window-title">
+                        <img src="assets/paint_16.png" width="16px" height="16px" />
+                        <p>shio</p>
+                    </div>
+                    <div class="window-body">
+                        <img src="assets/hsl2.jpg" width="155px" height="auto" />
+                    </div>
+                </div>
+                <div class="window" style="left: 725px; top: 188px;">
+                    <div class="window-title">
+                        <img src="assets/clock.png" width="16px" height="16px" />
+                        <p>time</p>
+                    </div>
+                    <div class="window-body">
+                        <p id="clock">...</p>
+                    </div>
+                </div>
+                <div class="window" style="left: 217px; top: 180px;">
+                    <div class="window-title">
+                        <img src="assets/paint_16.png" width="16px" height="16px" />
+                        <p>cirno spin</p>
+                    </div>
+                    <div class="window-body">
+                        <img src="assets/cirno.gif" />
+                    </div>
+                </div>
+                <div class="window" style="left: 470px; top: 155px;">
+                    <div class="window-title">
+                        <img src="assets/notepad.png" width="16px" height="16px" />
+                        <p>notepad</p>
+                    </div>
+                    <div class="window-body">
+                        <textarea id="notes" rows="6" cols="30" placeholder="write anything..."></textarea>
                     </div>
                 </div>
             </div>

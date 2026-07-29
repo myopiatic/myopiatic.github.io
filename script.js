@@ -70,5 +70,22 @@ incrementer.addEventListener("click", function() {
     counter.textContent = count;
 });
 
+const notes = document.getElementById("notes");
+notes.value = localStorage.getItem("notes") || "";
+
+notes.addEventListener("input", function() {
+    localStorage.setItem("notes", notes.value);
+});
+
+const clock = document.getElementById("clock");
+
+setInterval(function() {
+    const now = new Date();
+    const time24 = now.toLocaleTimeString("en-US", { hour12: false });
+
+    clock.textContent = time24;
+    console.log(time24);
+}, 1000);
+
 document.querySelectorAll(".window").forEach(makeDraggable);
 counter.textContent = count;
