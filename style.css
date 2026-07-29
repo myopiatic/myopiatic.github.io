@@ -1,0 +1,93 @@
+@font-face {
+    font-family: "w95fa";
+    src: url("assets/W95F.otf") format("opentype");
+}
+
+* {
+    font-family: "w95fa", sans-serif;
+}
+
+body {
+    background-color: #000;
+    margin: 0;
+}
+
+#wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    aspect-ratio: 4 / 3;
+    height: 100vh;
+    background-color: #008080;
+}
+
+.window {
+    border-top: 2px solid #fff;
+    border-left: 2px solid #fff;
+    border-bottom: 2px solid #000;
+    border-right: 2px solid #000;
+    background-color: #c1c4c8;
+    padding: 1px;
+}
+
+.window-title {
+    display: flex;
+    align-items: center;
+    color: #fff;
+    background-color: #1c00a6;
+    height: 20px;
+    padding: 2px 4px;
+    margin-bottom: 4px;
+    font-weight: bold;
+    gap: 3px;
+}
+
+.window-body {
+    border: none;
+    border-top: 1px solid #fff;
+    border-left: 1px solid #fff;
+    border-bottom: 1px solid #000;
+    border-right: 1px solid #000;
+    margin: 6px;
+    padding: 7px;
+}
+
+.window-buttons {
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 7px;
+    padding-bottom: 7px;
+}
+
+.window-buttons button {
+    background-color: #c9c8c6;
+    min-width: 70px;
+    border-top: 1px solid #fff;
+    border-left: 1px solid #fff;
+    border-bottom: 1px solid #000;
+    border-right: 1px solid #000;
+}
+
+.window-buttons button:active {
+    border-bottom: 1px solid #fff;
+    border-right: 1px solid #fff;
+    border-top: 1px solid #000;
+    border-left: 1px solid #000;
+}
+
+#avatar-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+#avatar {
+    border-radius: 50%;
+}
